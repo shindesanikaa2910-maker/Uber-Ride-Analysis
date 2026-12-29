@@ -1,4 +1,4 @@
-# Uber Ride Analysis – April 2014
+# Uber Ride Analysis 
 
 ## Project Overview
 This project analyzes Uber ride pickup data from April 2014 in New York City using Python.
